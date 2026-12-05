@@ -21,3 +21,7 @@ I build mobile apps end to end: the SwiftUI or Flutter client, the backend behin
 - **Mobile:** SwiftUI, WidgetKit, Flutter
 - **Backend:** Firebase (Firestore, Cloud Functions), Supabase, PostgreSQL, FastAPI
 - **Testing:** Swift Testing, vitest, pytest, emulator-based security-rule tests
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/ebrar-nur-sismen)
